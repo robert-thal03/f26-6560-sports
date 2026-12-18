@@ -3,7 +3,7 @@
 ##“The Contract Table,” addressed to the club’s lead negotiator
 
 ##Files in this folder
--	data/raw/batting_lines.csv — provided by the instructor, unmodified
+-	batting_lines.csv — provided by the instructor, unmodified
 -	Contract_Analysis_ipynb — main notebook, produces every number and figure cited in the memo
 -	contract_analysis_memo_thalheimer — the memo submitted to the lead negotiator
   
