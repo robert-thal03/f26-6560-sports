@@ -4,7 +4,7 @@
 #Files in this folder
 -	event_sample.csv — provided by the instructor, unmodified (contains information from first twenty games of each teams season in the league)
 -	tracking_sample.csv— provided by the instructor, unmodified (contains the tracking pitch data for one specific game used in the analysis)
--	analysis/Case 10 Workbook.ipynb — main google colab notebook used develop the POC and determine the rough estimate of cost for the MeridianTrack 
+-	Tracking Pitch Data Analysis.ipynb — main google colab notebook used develop the POC and determine the rough estimate of cost for the MeridianTrack 
 -	tracking_data_decision_memo.docx— the memo submitted to the Sporting Director containing the recommendation, POC, and estimate of costs
   
 ##How to reproduce
