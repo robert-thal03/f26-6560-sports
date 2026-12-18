@@ -21,5 +21,5 @@
 ##AI Usage
 
 Using the walkthrough workbook as a guide, I asked Claude to help me write the code so that it would run successfully without issue using my question of how quickly our team gets back on a turnover as a base. I also asked Claude to help ensure that my question was valid and able to be answered using the data provided to ensure it was a good choice for the POC. Furthermore, I asked Claude to help with coming up with some of my numbers for my cost estimates, ensuring that the numbers I chose were not too far-fetched. 
-<img width="468" height="638" alt="image" src="https://github.com/user-attachments/assets/b1aceee3-262f-471f-96f0-a94b6b9efcd0" />
+
 
