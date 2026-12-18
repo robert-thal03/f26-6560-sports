@@ -22,4 +22,5 @@
 -	The discount rate on future picks chosen changes the model’s recommendation from offer one to holding if the discount is at least 76%, making it less sensitive compared to the position premium
 
 ##AI Usage
+
 Using the walkthrough workbook as a guide, I asked Claude to help me write the code so that it would run successfully without issue. I also asked Claude to help come up with a way to determine the position premium, as I felt that was relevant to addressing the teams needs during this “win-now” window. I asked Claude to include the steps as written out in the workbook code, as well as including any needed disclaimers within the actual code itself to make it easier for an outside user to repeat the workbook without any prior knowledge. Lastly, I asked Calude to help me come up with a checklist for the ReadMe package to ensure I did not leave out any necessary pieces of information for the GM or anyone from the front office to go in and see the methods behind the recommendation. 
