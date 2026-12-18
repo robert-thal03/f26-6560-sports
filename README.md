@@ -5,6 +5,7 @@ Showcasing Data 6560 Coursework
 Robert (RJ) Thalheimer 
 
 ## Portfolio Description
+Contract Analysis of Three Potential Free Agent Signings, Draft Day Trade Decision Analysis, Tracking Pitch Data Subscription Analysis
 
 ## Selected Showcase Items
 
@@ -15,9 +16,3 @@ Robert (RJ) Thalheimer
 
 
 ## Item 3
-
-
-## Item 4
-
-
-## Item 5
