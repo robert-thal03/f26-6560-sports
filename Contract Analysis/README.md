@@ -18,4 +18,5 @@
 -	Fangraphs, "Guts!" leaderboard, `https://www.fangraphs.com/guts.aspx` — publishes season-specific wOBA weights.
 
 ##AI use
+
 I used Claude to help draft the necessary code in Google Collab (almost entirely based on the example model given during lecture 3) to run my own Linear weights model for the three selected players in their 2023. I also used Claude to constantly sanity-check the numbers and data generated from the new workbook using the given csv file, as well as ensuring I had the correct interpretation for my reasoning and explanations on the numbers generated from the model. 
