@@ -1,7 +1,7 @@
 #Analytical Package README: Draft Day Analysis
 
 ##Files in this folder
--	data/raw/historical_draft_outcomes.csv — previous drafted player outcomes (career) provided by the instructor, unmodified
+-	historical_draft_outcomes.csv — previous drafted player outcomes (career) provided by the instructor, unmodified
 -	Draft Day Analysis.ipynb — main google colab notebook used analyze each trade and help develop the recommendation
 -	draft_day_decision_memo.docx — the memo submitted to the GM containing the recommendation to each trade on draft day
   
