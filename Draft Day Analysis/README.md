@@ -2,11 +2,11 @@
 
 ##Files in this folder
 -	historical_draft_outcomes.csv — previous drafted player outcomes (career) provided by the instructor, unmodified
--	Draft Day Analysis.ipynb — main google colab notebook used analyze each trade and help develop the recommendation
+-	Draft_Day_Analysis.ipynb — main google colab notebook used analyze each trade and help develop the recommendation
 -	draft_day_decision_memo.docx — the memo submitted to the GM containing the recommendation to each trade on draft day
   
 ##How to reproduce
--	Follow code written out in Case 9 Workbook.ipynb, using listed steps as a guide throughout
+-	Follow code written out in Draft_Day_Analysis.ipynb, using listed steps as a guide throughout
 -	Must upload historical_draft_outcomes.csv in step one in order to run the code
   
 ##Other General Notes
