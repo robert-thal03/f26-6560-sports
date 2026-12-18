@@ -13,6 +13,7 @@ Contract Analysis of Three Potential Free Agent Signings, Draft Day Trade Decisi
 Contract Analysis
 
 ## Item 2
-
+Draft Day Decision Analysis
 
 ## Item 3
+Tracking Pitch Data Subscription Analysis
