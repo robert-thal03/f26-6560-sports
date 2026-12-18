@@ -10,7 +10,7 @@
 ##How to reproduce
 -	Python version: 3.14
 -	Install: pip install -r requirements.txt
--	Run: jupyter nbconvert --to notebook --execute analysis2.py (or open and run all cells)
+-	Run: jupyter nbconvert --to notebook --execute Contract_Analysis_ipynb (or open and run all cells)
   
 ##Data sources
 -	data/raw/batting_lines.csv — provided by the course, no modifications.
