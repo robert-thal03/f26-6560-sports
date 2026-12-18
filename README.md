@@ -10,7 +10,7 @@ Contract Analysis of Three Potential Free Agent Signings, Draft Day Trade Decisi
 ## Selected Showcase Items
 
 ## Item 1
-
+Contract Analysis
 
 ## Item 2
 
